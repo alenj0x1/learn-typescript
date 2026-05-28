@@ -1,0 +1,17 @@
+{
+  "name": "modulo-02-playground",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "practice-02": "tsx practice-02/index.ts",
+    "practice-03": "tsx practice-03/index.ts",
+    "practice-04": "tsx practice-04/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
